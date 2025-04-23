@@ -1,0 +1,4 @@
+* text=auto
+package-lock.json text eol=lf
+package.json text eol=lf
+eslint.config.mjs text eol=lf

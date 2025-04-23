@@ -1,0 +1,56 @@
+# Các thư mục và file được tạo bởi hệ thống
+.DS_Store
+Thumbs.db
+
+# Các thư mục và file được tạo bởi Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Các thư mục và file được tạo bởi các công cụ build
+dist/
+build/
+out/
+
+# Các file cấu hình môi trường
+.env
+.env.local
+.env.*.local
+
+# Các file log
+*.log
+
+# Các file tạm thời
+*.tmp
+*.swp
+*.swo
+
+# Các thư mục và file được tạo bởi IDE
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+
+# Các file cấu hình cụ thể cho dự án (nếu có)
+# config.js
+
+# Các file và thư mục khác không cần theo dõi
+coverage/
+.nyc_output/
+.cache/
+.parcel-cache/
+
+# Các file và thư mục liên quan đến testing
+__tests__/
+__mocks__/
+
+# Các file và thư mục liên quan đến documentation
+docs/
+
+# Các file backup
+*.bak
+
+/holders
+/wallets
+/src/test
+/src/geyser.ts

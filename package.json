@@ -1,0 +1,38 @@
+{
+  "name": "solana-bot-db",
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "migrate": "prisma migrate dev --name init",
+    "generate": "prisma generate"
+  },
+  "dependencies": {
+    "@coral-xyz/borsh": "^0.31.1",
+    "@inquirer/prompts": "^7.4.1",
+    "@prisma/client": "^6.6.0",
+    "@solana/web3.js": "^1.98.1",
+    "bn.js": "^5.2.1",
+    "buffer-layout": "^1.2.2",
+    "chalk": "^5.4.1",
+    "cli-table3": "^0.6.5",
+    "dotenv": "^16.5.0",
+    "figlet": "^1.8.1",
+    "gradient-string": "^3.0.0",
+    "grammy": "^1.36.0",
+    "inquirer": "^12.5.2",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "tsyringe": "^4.10.0",
+    "winston": "^3.17.0"
+  },
+  "devDependencies": {
+    "@types/figlet": "^1.7.0",
+    "@types/inquirer": "^9.0.7",
+    "prettier": "^3.5.3",
+    "prisma": "^6.6.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.3"
+  }
+}
