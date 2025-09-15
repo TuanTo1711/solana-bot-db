@@ -1,5 +1,6 @@
 generator client {
   provider = "prisma-client-js"
+  output   = "./client"
 }
 
 datasource db {
@@ -8,20 +9,14 @@ datasource db {
 }
 
 model PoolDiscovered {
-  id           Int      @id @default(autoincrement())
-  mintAddress  String   @unique
-  poolAddress  String?
-  baseToken    String?
-  quoteToken   String?
-  createdAt    DateTime @default(now())
-  handled      Boolean  @default(false)
-}
-
-model TxLog {
-  id          Int      @id @default(autoincrement())
-  mintAddress String
-  action      String
-  txSignature String
-  status      String
-  timestamp   DateTime @default(now())
+  id                    Int       @id @default(autoincrement())
+  mintAddress           String    @unique
+  poolAddress           String?   @unique
+  basePoolTokenAccount  String?   @unique
+  quotePoolTokenAccount String?   @unique
+  baseToken             String?
+  quoteToken            String?
+  createdAt             DateTime  @default(now())
+  expiredAt             DateTime?
+  handled               Boolean   @default(false)
 }
